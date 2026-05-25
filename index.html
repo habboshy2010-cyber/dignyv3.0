@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>دكني</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+
+</head>
+<body>
+
+<div class="bg"></div>
+
+<div id="message">
+تم الشراء ✅
+</div>
+
+<!-- المعلومات -->
+<div class="top-bar">
+
+<div class="money-box">
+💵
+<span id="money">0</span>
+IQD
+</div>
+
+<div class="xp-box">
+⭐
+<span id="xp">0</span>
+XP
+</div>
+
+</div>
+
+<!-- الواجهة -->
+<header class="hero">
+
+<h1>
+🔥 دكني 🔥
+</h1>
+
+<p>
+صنع في العمارة
+</p>
+
+</header>
+
+<!-- القائمة -->
+<section class="menu">
+
+<button onclick="showSection('tasks-section')">
+🎯 المهام
+</button>
+
+<button onclick="showSection('weapons-section')">
+🔫 المنتجات
+</button>
+
+<button onclick="showSection('games-section')">
+🎮 الألعاب
+</button>
+
+<button onclick="showSection('map-section')">
+🗺️ الخريطة
+</button>
+
+<button onclick="showSection('inventory-section')">
+🛒 المشتريات
+</button>
+
+</section>
+
+<!-- المهام -->
+<section id="tasks-section"
+class="content-section active-section">
+
+<h1>
+🎯 المهمة الحالية
+</h1>
+
+<div class="task-card">
+
+<p id="task-question">
+...
+</p>
+
+<input type="text"
+id="task-input">
+
+<button id="task-btn">
+تحقق
+</button>
+
+</div>
+
+</section>
+
+<!-- الأسلحة -->
+<section id="weapons-section"
+class="content-section">
+
+<div class="weapons">
+
+<!-- نص اخمص -->
+<div class="weapon-card">
+
+<div class="weapon-icon ak">
+⚡
+</div>
+
+<h2>
+نص اخمص
+</h2>
+
+<p class="weapon-price">
+100,000 IQD
+</p>
+
+<button class="open-btn">
+فتح
+</button>
+
+<div class="weapon-page">
+
+<div class="counter">
+
+<button class="minus">
+-
+</button>
+
+<span class="count">
+0
+</span>
+
+<button class="plus">
++
+</button>
+
+</div>
+
+<div class="total-price">
+السعر الكلي:
+0 IQD
+</div>
+
+<button class="buy-btn">
+تأكيد الشراء
+</button>
+
+</div>
+
+</div>
+
+<!-- M4 -->
+<div class="weapon-card">
+
+<div class="weapon-icon m4">
+🔥
+</div>
+
+<h2>
+M4
+</h2>
+
+<p class="weapon-price">
+125,000 IQD
+</p>
+
+<button class="open-btn">
+فتح
+</button>
+
+<div class="weapon-page">
+
+<div class="counter">
+
+<button class="minus">
+-
+</button>
+
+<span class="count">
+0
+</span>
+
+<button class="plus">
++
+</button>
+
+</div>
+
+<div class="total-price">
+السعر الكلي:
+0 IQD
+</div>
+
+<button class="buy-btn">
+تأكيد الشراء
+</button>
+
+</div>
+
+</div>
+
+<!-- ميمي -->
+<div class="weapon-card">
+
+<div class="weapon-icon mimi">
+💀
+</div>
+
+<h2>
+ميمي
+</h2>
+
+<p class="weapon-price">
+350,000 IQD
+</p>
+
+<button class="open-btn">
+فتح
+</button>
+
+<div class="weapon-page">
+
+<div class="counter">
+
+<button class="minus">
+-
+</button>
+
+<span class="count">
+0
+</span>
+
+<button class="plus">
++
+</button>
+
+</div>
+
+<div class="total-price">
+السعر الكلي:
+0 IQD
+</div>
+
+<button class="buy-btn">
+تأكيد الشراء
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- الألعاب -->
+<section id="games-section"
+class="content-section">
+
+<div class="mini-game">
+
+<h1>
+🎲 لعبة التخمين
+</h1>
+
+<p>
+خمن رقم من 1 الى 15
+</p>
+
+<input type="number"
+id="guess-input">
+
+<button id="guess-btn">
+تخمين
+</button>
+
+</div>
+
+</section>
+
+<!-- المشتريات -->
+<section id="inventory-section"
+class="content-section">
+
+<h1>
+🛒 مشترياتك
+</h1>
+
+<div id="inventory-list">
+
+</div>
+
+</section>
+
+<!-- الخريطة -->
+<section id="map-section"
+class="content-section">
+
+<h1>
+🌍 خريطة العالم
+</h1>
+
+<div id="map"></div>
+
+</section>
+
+<script
+src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js">
+</script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
